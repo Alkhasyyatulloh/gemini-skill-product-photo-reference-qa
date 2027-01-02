@@ -1,5 +1,9 @@
 # Product Photo Reference Qa Skill for Gemini
 
+![Animated demo](demo.gif)
+
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
 A product photo reference QA skill for Gemini that QA-checks generated product images against real reference photos for truthfulness.
 
 This product photo reference QA is for creators and builders who use Gemini and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable product photo reference QA workflow instead of improvising each time.
